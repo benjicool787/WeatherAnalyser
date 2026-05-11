@@ -48,7 +48,7 @@ def csv_einlesen(dateipfad):
     return messwerte
  
  
-def merge(links, rechts, schluessel):
+def _merge(links, rechts, schluessel):
     """
     Führt zwei sortierte Listen zu einer sortierten Liste zusammen.
  
